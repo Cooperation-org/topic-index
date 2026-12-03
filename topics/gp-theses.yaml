@@ -46,3 +46,18 @@ expand:
     templates:
       - "{region} early stage venture fund investment thesis"
       - "{region} impact investment fund criteria"
+  - values:
+      focus: [AI, AI agents, developer tools, open source, trust and safety, digital identity, verifiable credentials,
+              future of work, workforce, HR tech, hiring, fintech, financial inclusion, proptech, real estate, health data,
+              digital health, neurodiversity, disability, accessibility, consumer, ethical consumer, ESG data, supply chain,
+              civic tech, govtech, cooperatives, employee ownership, impact, climate, B2B SaaS, small business,
+              solo founders, female founders, Latinx founders, Black founders, immigrant founders, Arizona, Southwest]
+    templates:
+      - "{focus} pre-seed fund thesis"
+      - "{focus} pre-seed fund apply"
+  - values:
+      period: [December 2026, January 2027, winter 2027, spring 2027]
+    templates:
+      - "pre-seed fund applications open {period}"
+      - "startup accelerator application deadline {period}"
+      - "pre-seed investment program apply {period}"
